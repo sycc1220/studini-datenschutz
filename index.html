@@ -23,12 +23,16 @@ aside,.notice{background:var(--tint);padding:1rem 1.15rem;border-radius:.9rem;ma
 <header>
 <strong>Studini · Geschlossene TestFlight-Beta</strong>
 <h1>Datenschutzerklärung</h1>
-<p>Stand 17. Dezember 2026 · Für Studini ab Version 1.0 (Build 7)</p>
-<aside><strong>Kurz erklärt</strong>
-<p>Du kannst mit heruntergeladenen Lernpaketen offline lernen. Der Entwickler bekommt dadurch weder dein Lernjournal noch deinen API-Schlüssel. iCloud und OpenAI schaltest du getrennt frei. Während des Betatests teilt Apple automatisch technische Nutzungs- und Absturzdaten mit dem Entwickler.</p>
+<p>Stand 23. Dezember 2026 · Studini 1.0 für iPhone, iPad und Mac · ab Build 15</p>
+<aside><strong>Das Wichtigste vorab</strong>
+<p>Mit heruntergeladenen Paketen kannst du offline lernen. Du brauchst weder ein Studini-Konto noch einen KI-Zugang. Der Entwickler betreibt keinen eigenen Anwendungsserver. Die App enthält keine Werbung und kein Tracking-SDK.</p>
+<p>iCloud, ChatGPT und die kostenpflichtige OpenAI-API sind getrennte Optionen. Im Chat kann Studini den sichtbaren Lerntext automatisch mitsenden. Auch frühere Nachrichten können Teil einer Frage sein. Über TestFlight erhält der Entwickler während des Tests technische Nutzungs- und Absturzdaten von Apple.</p>
 </aside>
 <nav aria-label="Direkt zum Abschnitt">
-<a href="#geraet">Auf dem Gerät</a><a href="#icloud">iCloud</a><a href="#openai">OpenAI</a><a href="#beta">TestFlight</a><a href="#schutz">Schutzmaßnahmen</a><a href="#loeschen">Löschen</a><a href="#rechte">Deine Rechte</a><a href="#kontakt">Kontakt</a>
+<a href="#geraet">Auf dem Gerät</a><a href="#chat">Chatverlauf</a><a href="#icloud">iCloud</a>
+<a href="#openai">KI-Anfragen</a><a href="#abo">ChatGPT</a><a href="#api">API</a><a href="#audio">Sprache und Live</a>
+<a href="#loeschen">Widerruf und Löschen</a><a href="#teilen">Dateien</a><a href="#beta">TestFlight</a>
+<a href="#schutz">Externe Dienste</a><a href="#rechte">Deine Rechte</a><a href="#kontakt">Kontakt</a>
 </nav>
 </header>
 
@@ -39,32 +43,67 @@ aside,.notice{background:var(--tint);padding:1rem 1.15rem;border-radius:.9rem;ma
 
 <section id="geraet">
 <h2>Was auf deinem Gerät passiert</h2>
-<p>Studini speichert deine Bibliothek mit Texten und Medien sowie dein Lernjournal. Dazu gehören Antworten, Zeitpunkte, Lernstatistiken, Prüfungen, Wiederholungen, Lesepositionen, Notizen, Markierungen und Zeichnungen. Sie ermöglichen dir, weiterzulernen und fällige Fragen zu wiederholen. Einstellungen und Erinnerungen werden lokal verwaltet. Mitteilungen können je nach Systemeinstellung auf dem Sperrbildschirm erscheinen.</p>
-<p><strong>Lokale Lernhilfe.</strong> Bei der Auswahl „Apple Intelligence“ verarbeitet das Modell Fragen und unterstützte Bildausschnitte auf deinem Gerät. Studini verwendet dafür weder Private Cloud Compute noch OpenAI. Die lokale Diktierfunktion verarbeitet Sprache auf dem Gerät. Apple kann dafür Modelle und Sprachdateien herunterladen. Den Mikrofonzugriff kannst du in den Systemeinstellungen entziehen.</p>
-<p>Studini betreibt keinen eigenen Anwendungsserver und verwendet weder Werbung noch ein Tracking-SDK. Gerätebackups und selbst gewählte Speicherorte können zusätzliche Kopien enthalten.</p>
+<p>Studini speichert deine Bibliothek mit Lerntexten und Medien sowie dein Lernjournal. Antworten, Zeitpunkte, Lernstatistiken, Prüfungen und Prüfungstermine, Wiederholungen, Lesepositionen, Notizen, Markierungen und Zeichnungen helfen dir, weiterzulernen. Einstellungen und Erinnerungen werden lokal verwaltet. Mitteilungen können auf dem Sperrbildschirm erscheinen.</p>
+<p>Mit „Apple Intelligence“ verarbeitet Studini die Lernfrage und unterstützte Bildausschnitte auf dem Gerät. Auch für Diktat und Vorlesen gibt es lokale Optionen. Apple kann dafür Modelle und Sprachdateien herunterladen. Prüfe die Auswahl für jede Funktion einzeln. Selbst bei einer lokal beantworteten Frage kann beispielsweise das gewählte <a href="#audio">API-Diktat</a> die Aufnahme zuvor an OpenAI senden.</p>
+<p>Lokale Inhalte bleiben grundsätzlich erhalten, bis du sie löschst. Für Chats gelten eigene Fristen. Gerätebackups und selbst gewählte Speicherorte können zusätzliche Kopien enthalten.</p>
+</section>
+
+<section id="chat">
+<h2>Was im Studini-Chat bleibt</h2>
+<p>Damit du das letzte Gespräch zu einem Lernblock fortsetzen kannst, speichert Studini den Verlauf zunächst lokal. Dazu gehören Titel, Fragen, ausgewählte Textstellen, Antworten mit Quellen, Lernstellen und Paketbezug, Zeitpunkte, verwendeter Dienst und Anheftungen. Studini vermerkt auch, ob ein Bild oder der sichtbare Lernbereich einbezogen wurde.</p>
+<p>Die ursprünglichen Bild- und Tondateien und der automatisch ergänzte Lerntext werden im Verlauf nicht als eigene Inhalte abgelegt. Ihre Inhalte können aber in deiner Frage, einer Abschrift oder der Antwort stehen.</p>
+<p>Unter „Automatisch löschen“ sind <strong>30 Tage ab der letzten Antwort</strong> voreingestellt. Du kannst eine Frist zwischen einem Tag und einem Jahr oder „Nie“ wählen. Studini prüft die Frist unter anderem beim Öffnen des Chats. Angeheftete Gespräche sind von der automatischen Löschung ausgenommen. Eine kürzere Frist kann schon vorhandene Gespräche betreffen. Über „Chatverlauf verwalten“ kannst du einzelne Gespräche löschen. Als Notiz in „Gemerkt“ gespeicherte Antworten bleiben separat im Lernjournal.</p>
 </section>
 
 <section id="icloud">
-<h2>Was du über iCloud abgleichen kannst</h2>
-<p>Unter <strong>„Private iCloud“</strong> entscheidest du auf jedem Gerät über den Abgleich mit deinem Apple Account.</p>
+<h2>Was Apple für den Abgleich erhält</h2>
+<p>Du entscheidest unter „Private iCloud“ auf jedem Gerät, ob du deine Daten über deinen Apple Account abgleichst. Der Abgleich ermöglicht dir, auf einem anderen Gerät weiterzulernen.</p>
 <ul>
-<li><strong>Lernjournal.</strong> Wenn du den Abgleich einschaltest, überträgt Studini Journaleinträge einschließlich gespeicherter KI-Notizen in deine private CloudKit-Datenbank bei Apple und ruft sie auf deinen verbundenen Geräten ab. Studini liest außerdem vorhandene Lernpakete aus deinem iCloud Drive.</li>
-<li><strong>Lernpakete.</strong> Erst mit „Eigene Pakete hochladen“ legt Studini auch deine eigenen Pakete samt Medien in iCloud Drive ab. Das schließt private Inhalte ein. Die Paketdateien haben dort kein zusätzliches Exportpasswort. Halte den Ordner privat.</li>
+<li><strong>Lernjournal.</strong> Wenn du „Privaten Abgleich einschalten“ bestätigst, legt Studini eine lokale Sicherung an und überträgt Journaleinträge einschließlich eigener Prüfungstermine und gespeicherter KI-Notizen in deine private CloudKit-Datenbank bei Apple. Die App liest auch vorhandene Lernpakete aus deinem iCloud Drive.</li>
+<li><strong>Lernpakete.</strong> Mit „Eigene Pakete hochladen“ gelangen auch deine eigenen Pakete einschließlich privater Texte und Medien in iCloud Drive. Die Dateien haben dort kein zusätzliches Exportpasswort. Halte den Ordner privat.</li>
+<li><strong>Gesamter Chatverlauf.</strong> Erst mit der zusätzlichen Bestätigung „Chatverlauf über iCloud“ werden bisherige und neue <a href="#chat">Studini-Gespräche</a> über dein privates iCloud Drive abgeglichen. Die Löschfrist, Anheftungen und Löschungen gelten dann auf den teilnehmenden Geräten. Bilddateien, Ton und Zugangsdaten gehören nicht zum Chatabgleich.</li>
 </ul>
-<p>Andere Testpersonen erhalten über TestFlight keinen Zugriff auf diese Daten. Apple verschlüsselt iCloud-Daten bei Übertragung und Speicherung. Ob zusätzlich Ende-zu-Ende-Verschlüsselung gilt, hängt von der Datenart und deinen <a href="https://support.apple.com/de-de/102651">iCloud-Schutzeinstellungen</a> ab.</p>
+<p>Der Abgleich kann sich verzögern, besonders wenn ein Gerät offline ist. Damit gelöschte Chats beim nächsten Abgleich gelöscht bleiben, können Kennungen und Zeitangaben ohne Gesprächsinhalt bestehen bleiben. <a href="#loeschen">Ausschalten allein entfernt keine Kopien.</a></p>
+<p>Andere Testpersonen erhalten über TestFlight keinen Zugriff auf deine private iCloud. Apple verschlüsselt die Daten beim Transport und bei der Speicherung. Eine zusätzliche Ende-zu-Ende-Verschlüsselung hängt von der Datenart und deinen <a href="https://support.apple.com/de-de/102651">iCloud-Schutzeinstellungen</a> ab.</p>
 </section>
 
 <section id="openai">
-<h2>Wann OpenAI Daten erhält</h2>
-<p>Du benötigst einen eigenen API-Schlüssel und die ausdrückliche Freigabe auf diesem Gerät. In der Einstellung „Automatisch“ kann Studini nach dieser Freigabe OpenAI verwenden. Je nach Funktion sendet die App bei deiner Nutzung folgende Daten direkt und verschlüsselt an OpenAI. Es können API-Kosten entstehen.</p>
+<h2>Was beim Fragen an OpenAI geht</h2>
+<p>Unter „KI“ wählst du den Zugang für Text und Bilder. Bei einer Anfrage über <a href="#abo">ChatGPT</a> oder die <a href="#api">API</a> sendet Studini die Daten verschlüsselt direkt an OpenAI, damit das gewählte Modell deine Frage beantworten kann. OpenAI erhält auch technische Daten wie IP-Adresse, Modellwahl und Nutzung zur Bereitstellung, Sicherheit und Erfassung des Verbrauchs.</p>
 <ul>
-<li><strong>Frage oder Bild.</strong> Deine Frage, der gewählte Text oder Bildausschnitt und eine Anweisung für die Lernhilfe dienen zur Beantwortung. Für diese Anfragen setzt Studini <code>store=false</code>. Das schließt Sicherheitsprotokolle nicht aus.</li>
-<li><strong>Vorlesen.</strong> Fehlende Textabschnitte, die gewählte Stimme und die Vorleseanweisung dienen der Sprachausgabe. Eine Hörprobe verwendet einen vorgegebenen Beispieltext. Bereits erzeugte Vorlesespuren können lokal wiederverwendet werden.</li>
-<li><strong>Live.</strong> Vom Start bis zum Stopp gehen deine Stimme und der aktuelle Lernkontext mit Text und Bildbeschreibungen an OpenAI. Der Kontext kann sich beim Scrollen ändern. Studini überträgt dabei kein Bildschirmvideo und keine Bildschirmfotos. Mit „Stopp“ beendest du das Gespräch.</li>
+<li><strong>Aktuelle Frage.</strong> Übermittelt werden die Anweisung für die Lernhilfe, deine Frage und je nach Auswahl markierter Text oder ein Bildausschnitt. Das Buchsymbol fügt standardmäßig den sichtbaren Lerntext samt Bildbeschreibungen hinzu. Schalte es vor dem Senden aus, wenn du diesen Kontext weglassen möchtest.</li>
+<li><strong>Folgefragen.</strong> Studini kann bis zu 24 frühere Fragen mit Textauswahl und Antworten desselben Gesprächs über denselben Zugangsweg erneut senden. Bei langen Texten kürzt Studini den Kontext. Frühere Bilddateien werden nicht erneut gesendet. Wähle „Neuer Chat“, wenn du ohne frühere Nachrichten beginnen möchtest. Das Buchsymbol steuert den sichtbaren Lerntext separat.</li>
+<li><strong>Websuche.</strong> Wenn du sie im Chat oder für Live erlaubst, kann OpenAI zur Recherche Suchanfragen aus dem Gespräch ableiten und an externe Suchdienste weitergeben. Die Anweisung an das Modell soll persönliche Angaben und wörtliche private Lerntexte ausschließen. Verlasse dich bei vertraulichen Inhalten nicht auf diesen Filter. Beim Öffnen einer Quelle erhält deren Betreiber Verbindungsdaten.</li>
 </ul>
-<p><strong>Dein Schlüssel</strong> liegt biometrisch geschützt im Schlüsselbund dieses Geräts. Zur Anmeldung bei der API wird er an OpenAI übermittelt. Er wird von Studini weder per iCloud synchronisiert noch in Lernpakete, Journal oder Exporte geschrieben. Ausgewählte Antworten kannst du selbst als Notiz speichern.</p>
-<p>OpenAI verarbeitet auch technische Verbindungs- und Nutzungsdaten wie IP-Adresse und API-Verbrauch. Laut OpenAI dienen API-Inhalte standardmäßig nicht dem Modelltraining, außer du oder deine Organisation gebt Daten dafür frei. Sicherheitsprotokolle können Eingaben und Antworten üblicherweise bis zu 30 Tage enthalten. Rechtliche Pflichten oder der Schutz vor Missbrauch können längere Fristen erfordern. Maßgeblich sind der jeweilige Dienst und die <a href="https://developers.openai.com/api/docs/guides/your-data">Einstellungen deines API-Kontos</a>.</p>
-<p><strong>Bitte sende keine Patientendaten, Zugangsdaten, identifizierenden Bilder oder vertraulichen Lehrunterlagen.</strong> Prüfe vor dem Start eines Live-Gesprächs auch den sichtbaren Lerninhalt.</p>
+<p>Für diese Text- und Bildanfragen setzt Studini <code>store=false</code>. Damit fordert die App keine Speicherung der Antwort zum späteren Abruf über die Schnittstelle an. Sicherheitsprotokolle und der eigene Studini-Verlauf bleiben davon getrennt.</p>
+<p class="notice"><strong>Prüfe deine Auswahl vorab.</strong> Sende keine Patientendaten, Zugangsdaten, identifizierenden Bilder oder vertraulichen Lehrunterlagen. Achte auch auf Personen und Gespräche in deiner Umgebung.</p>
+</section>
+
+<section id="abo">
+<h2>Mit ChatGPT anmelden und das Abo nutzen</h2>
+<p>„Mit ChatGPT fortfahren“ öffnet die Anmeldung bei OpenAI im Systembrowser. Dafür brauchst du keinen eigenen API-Schlüssel. Dein Passwort gibst du bei OpenAI ein. Die Anmeldung selbst sendet keine Lernfrage. Studini erhält dadurch keinen Zugriff auf deine bisherigen Unterhaltungen in ChatGPT.</p>
+<p>Studini fordert über OAuth grundlegende Profil- und E-Mail-Berechtigungen sowie die Erlaubnis zur Nutzung und Erneuerung der Sitzung an. Eine zufällige lokale Kennung ordnet die Installation zu. Die Rückgabe des Anmeldecodes erfolgt über eine vorübergehende Verbindung auf demselben Gerät, höchstens fünf Minuten lang. Studini prüft die Identität und speichert Konto- und Client-Kennungen sowie Zugriffs- und gegebenenfalls Erneuerungstokens im lokalen Schlüsselbund. So kannst du angemeldet bleiben und verfügbare Modelle abfragen.</p>
+<p>Die <a href="https://openai.com/policies/sign-in-with-chatgpt-terms/">Anmeldung</a> allein erlaubt noch keine KI-Anfragen über deinen Tarif. Dafür muss OpenAI den Zugang unterstützen und du musst die Nutzung deines Abos oder deiner Credits erlauben. Bei einem Limit kannst du eine angebotene kostenpflichtige API-Anfrage separat bestätigen. Bei diesem einmaligen Wechsel wird die aktuelle Anfrage ohne frühere Chattexte gesendet.</p>
+<p>Für deinen persönlichen Zugang gelten die jeweiligen <a href="https://openai.com/de-DE/policies/eu-privacy-policy/">Datenschutzhinweise von OpenAI</a> und Kontoeinstellungen. OpenAI kann bei Diensten für Privatpersonen geeignete Inhalte je nach Dienst und Einstellung zur Modellverbesserung verwenden. Prüfe die <a href="https://help.openai.com/en/articles/7730893-data-controls-faq">Datenkontrollen in ChatGPT</a>. Die Aufbewahrung richtet sich unter anderem nach Zweck, Einstellungen, Sicherheitsbedarf und gesetzlichen Pflichten. Für diesen Anmeldeweg lässt sich aus den API-Regeln weder eine feste Löschfrist noch ein Ausschluss von Training ableiten.</p>
+</section>
+
+<section id="api">
+<h2>Mit eigenem API-Schlüssel arbeiten</h2>
+<p>Die OpenAI-API wird separat abgerechnet. Du hinterlegst deinen Schlüssel und aktivierst unter „OpenAI · API“ die Freigabe „Ich erlaube die Übertragung an OpenAI“. Studini verwendet den Schlüssel zur Authentifizierung bei OpenAI und schützt ihn im lokalen Schlüsselbund mit der Geräteauthentifizierung. Nach dem Entsperren kann die Freigabe auch bei einem App-Wechsel bis zum Beenden bestehen bleiben.</p>
+<p>API-Schlüssel und ChatGPT-Sitzung werden getrennt verwaltet. Studini nimmt sie weder in den iCloud-Abgleich noch in Lernpakete, Journal oder Exporte auf. Der Entwickler erhält sie nicht.</p>
+<p>Nach den <a href="https://developers.openai.com/api/docs/guides/your-data">API-Datenregeln von OpenAI</a> werden API-Inhalte standardmäßig nicht zum Training der Basismodelle verwendet. Eine Freigabe durch dich oder deine Organisation kann das ändern. Bei einem Teil der API-Kunden kann OpenAI Inhalte auch ohne diese Freigabe zur <a href="https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance">Schulung und Prüfung von Sicherheitssystemen</a> nutzen.</p>
+<p>Bei Antworten, Live und Echtzeit-Sprachausgabe können Sicherheitsprotokolle Inhalte normalerweise bis zu 30 Tage enthalten. Rechtliche Pflichten und die Abwehr von Schäden können längere Fristen erfordern. Bei Verdacht auf Darstellungen sexuellen Kindesmissbrauchs kann OpenAI Bilder zur manuellen Prüfung aufbewahren. Für die Transkriptionsschnittstelle führt OpenAI derzeit keine Speicherung des Inhalts in Missbrauchsprotokollen oder als Anwendungszustand auf. Technische Nutzungs- und Abrechnungsdaten können gesondert anfallen.</p>
+</section>
+
+<section id="audio">
+<h2>Diktat, Vorlesen und Live</h2>
+<p>Für die folgenden OpenAI-Sprachfunktionen nutzt Studini die separat freigegebene API. Mikrofonzugriff erlaubst du zusätzlich im System. Du kannst ihn in den Systemeinstellungen wieder entziehen.</p>
+<ul>
+<li><strong>Diktat.</strong> Beim OpenAI-Diktat wird deine Aufnahme als WAV-Datei mit der Sprachangabe Deutsch und festen Hinweisen zu Fachbegriffen an OpenAI gesendet, um sie in Text umzuwandeln (<code>gpt-transcribe</code>). Die Übermittlung zur Erkennung erfolgt bereits vor dem Absenden einer Chatfrage. Das Löschen des Entwurfs macht die Transkription nicht rückgängig.</li>
+<li><strong>Vorlesen.</strong> Für die Sprachausgabe erhält OpenAI den jeweiligen Text, die Stimme und eine Vorleseanweisung. Das gilt auch beim automatischen Vorlesen nach einer diktierten Frage. Eine Hörprobe nutzt einen Beispieltext. Studini kann Lernaufnahmen zur Wiederverwendung lokal speichern. Neue Vorleseaufnahmen von Chatantworten bleiben im Arbeitsspeicher. Hörproben bleiben bis zur Bereinigung des lokalen Zwischenspeichers erhalten.</li>
+<li><strong>Live.</strong> Vom Start bis zu „Stopp“ oder dem Zeitlimit erhält OpenAI deine Stimme für das Gespräch. Voreingestellt sind zehn Minuten, maximal 60. Beim Start über die Welle oder das Kürzel folgt der geteilte Lerntext samt Bildbeschreibungen standardmäßig dem Scrollen. Das lässt sich mit „Sichtbaren Lernbereich teilen“ ausschalten. Beim Start im Chat wählst du „Nur Sprache“ oder einen vorher geprüften Ausschnitt.</li>
+<li><strong>Zusatzanfragen bei Live.</strong> Für eine Bildanalyse oder die separat erlaubte Websuche kann Studini einen Gesprächsauszug mit freigegebenem Kontext an die API senden. Beim Teilen des Lernbereichs oder eines Ausschnitts kann dazu auch das sichtbare Lernbild oder der Ausschnitt gehören. Es wird kein fortlaufendes Bildschirmvideo übertragen.</li>
+</ul>
 </section>
 
 <section id="teilen">
@@ -82,22 +121,24 @@ aside,.notice{background:var(--tint);padding:1rem 1.15rem;border-radius:.9rem;ma
 
 <section id="schutz">
 <h2>Schutz bei externen Diensten</h2>
-<p>Für Empfänger, an die Studini Nutzerdaten übermittelt, gilt der gleiche oder ein gleichwertiger Schutzmaßstab wie in dieser Erklärung und den <a href="https://developer.apple.com/app-store/review/guidelines/#privacy">Datenschutzvorgaben von Apple</a>. Dazu gehören die Beschränkung auf den jeweiligen Zweck, geschützte Übertragungswege, begrenzte Zugriffsrechte und Regeln zur Aufbewahrung und Löschung. Die Schutzmaßnahmen unterscheiden sich je nach Dienst.</p>
-<p>Eine Verarbeitung außerhalb des Europäischen Wirtschaftsraums, etwa in den USA, ist möglich. Die verlinkten Datenschutzhinweise erläutern die jeweiligen Garantien und wie du weitere Informationen dazu erhältst.</p>
+<p>Für Empfänger von Daten aus Studini gelten die Schutzanforderungen dieser Erklärung und die <a href="https://developer.apple.com/app-store/review/guidelines/#privacy">Datenschutzvorgaben von Apple</a>. Die Empfänger müssen einen mindestens gleichwertigen Schutz gewährleisten. Dazu gehören die Beschränkung auf den jeweiligen Zweck, geschützte Übertragungswege, begrenzte Zugriffsrechte und Regeln zur Aufbewahrung und Löschung. Die Schutzmaßnahmen unterscheiden sich je nach Dienst.</p>
+<p>Eine Verarbeitung außerhalb des Europäischen Wirtschaftsraums, etwa in den USA, ist möglich. Für Angaben zu den jeweils geltenden Garantien und für eine Kopie kannst du dich an den <a href="#kontakt">Entwickler</a> oder an den jeweiligen Dienst wenden.</p>
 <ul>
 <li><a href="https://www.apple.com/legal/privacy/de-ww/">Apple</a> nennt für internationale Übermittlungen aus dem EWR die Standardvertragsklauseln der EU-Kommission. Eine Kopie kannst du über <a href="https://www.apple.com/de/legal/privacy/contact/">Apple Datenschutz</a> anfordern.</li>
-<li><a href="https://openai.com/enterprise-privacy/">OpenAI</a> beschreibt für die API Verschlüsselung beim Transport und bei der Speicherung sowie Zugriffskontrollen. Je nach Vertragsverhältnis und Empfänger kommen Angemessenheitsbeschlüsse oder Standardvertragsklauseln zum Einsatz. Weitere Angaben findest du in den <a href="https://openai.com/de-DE/policies/privacy-policy/">Datenschutzhinweisen</a> und, soweit für dein Konto anwendbar, im <a href="https://openai.com/policies/data-processing-addendum/">Vertrag zur Datenverarbeitung</a>.</li>
+<li><a href="https://openai.com/enterprise-privacy/">OpenAI</a> beschreibt für die API Verschlüsselung beim Transport und bei der Speicherung sowie Zugriffskontrollen. Je nach Vertragsverhältnis und Empfänger kommen Angemessenheitsbeschlüsse oder Standardvertragsklauseln zum Einsatz. Weitere Angaben findest du in den <a href="https://openai.com/de-DE/policies/eu-privacy-policy/">Datenschutzhinweisen</a> und, soweit für dein Konto anwendbar, im <a href="https://openai.com/policies/data-processing-addendum/">Vertrag zur Datenverarbeitung</a>.</li>
 <li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> nennt unter anderem EU-Standardvertragsklauseln und für erfasste Übermittlungen in die USA das EU-US Data Privacy Framework.</li>
 </ul>
-<p><strong>Diese Webseite.</strong> Beim Besuch protokolliert <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> deine IP-Adresse zur Sicherheit. GitHub richtet die Speicherdauer nach dem Zweck und den gesetzlichen Pflichten. Eine feste Frist für diese Serverprotokolle nennt GitHub dort nicht. Diese Seite bindet keine Analysewerkzeuge, externen Schriften oder Skripte ein. Die verlinkten Anbieter erhalten beim Öffnen eines Links Verbindungsdaten.</p>
+<p><strong>Diese Webseite.</strong> Wenn du diese Seite über GitHub Pages aufrufst, protokolliert <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> deine IP-Adresse zur Sicherheit. GitHub richtet die Speicherdauer nach dem Zweck und den gesetzlichen Pflichten. Eine feste Frist für diese Serverprotokolle nennt GitHub dort nicht. Diese Seite bindet keine Analysewerkzeuge, externen Schriften oder Skripte ein. Die verlinkten Anbieter erhalten beim Öffnen eines Links Verbindungsdaten.</p>
 </section>
 
 <section id="loeschen">
 <h2>Freigaben zurücknehmen und Daten löschen</h2>
 <ul>
-<li><strong>OpenAI.</strong> Beende laufende Gespräche. Schalte in den Einstellungen unter „OpenAI-Zugang“ die Freigabe „Ich erlaube die Übertragung an OpenAI“ auf jedem Gerät aus. Über „Schlüssel auf diesem Gerät entfernen“ löschst du den lokalen Eintrag. Er kann eine Deinstallation überdauern. Um ihn vollständig zu sperren, widerrufe ihn auch im API-Konto bei OpenAI.</li>
-<li><strong>Gespeicherte Stimmen.</strong> Unter „Gespeicherte Vorlesespuren“ kannst du alle lokalen KI-Vorlesespuren löschen. Originalaufnahmen in Lernpaketen bleiben erhalten.</li>
-<li><strong>iCloud.</strong> Unter „Private iCloud“ kannst du „Eigene Pakete hochladen“ für alle Pakete deaktivieren oder mit „Auf diesem Gerät ausschalten“ den gesamten Abgleich beenden. Wiederhole das auf allen beteiligten Geräten. Schon übergebene Vorgänge können noch abgeschlossen werden. Das Ausschalten löscht keine vorhandenen Kopien.</li>
+<li><strong>ChatGPT.</strong> Wähle auf jedem verbundenen Gerät unter „KI“ → „ChatGPT · Abo“ beim jeweiligen Konto „Abmelden“. Studini versucht, die Erneuerungsberechtigung bei OpenAI zu widerrufen, und entfernt die lokalen Sitzungstokens bei erfolgreicher lokaler Abmeldung. Über „Nutzung und Freigaben verwalten“ gelangst du bei verbundenem Konto zu ChatGPT. Prüfe und widerrufe die Berechtigung auch direkt in ChatGPT, besonders wenn Studini den Widerruf nicht bestätigen konnte. Lokale Kennungen für die Wiederanmeldung und der Studini-Verlauf können erhalten bleiben.</li>
+<li><strong>API.</strong> Stoppe laufende Gespräche und schalte unter „KI“ → „OpenAI · API“ die Übertragungsfreigabe auf jedem Gerät aus. Mit „Schlüssel auf diesem Gerät entfernen“ löschst du den lokalen Eintrag. Schlüsselbundeinträge können eine Deinstallation überdauern. Widerrufe den Schlüssel im API-Konto bei OpenAI, um ihn vollständig zu sperren.</li>
+<li><strong>Chats.</strong> Lösche Gespräche bei aktivem Chatabgleich und lasse die beteiligten Geräte synchronisieren. Entferne bei Bedarf separate Notizen. Abschalten, Abmelden oder Löschen in Studini entfernt keine bereits an OpenAI übermittelten Daten.</li>
+<li><strong>Gespeicherte Vorlesespuren.</strong> Unter „Gespeicherte Vorlesespuren“ kannst du alle lokalen KI-Vorlesespuren löschen. Originalaufnahmen in Lernpaketen bleiben erhalten.</li>
+<li><strong>iCloud.</strong> Unter „Private iCloud“ kannst du „Chatverlauf über iCloud“ oder „Eigene Pakete hochladen“ ausschalten oder mit „Auf diesem Gerät ausschalten“ den gesamten Abgleich beenden. Wiederhole das auf allen beteiligten Geräten. Schon übergebene Vorgänge können noch abgeschlossen werden. Das Ausschalten löscht keine vorhandenen Kopien.</li>
 <li><strong>Lokale Daten und Kopien.</strong> Lokale Inhalte bleiben grundsätzlich bis zur Löschung erhalten. Ältere Journalereignisse können auch nach Entfernen einer sichtbaren Notiz bestehen bleiben. Sichere erst, was du behalten möchtest. Entferne bei Bedarf lokale App-Daten, CloudKit-Daten, Dateien in iCloud Drive, Exporte und Sicherungen getrennt. Der Entwickler kann deine private iCloud nicht leeren.</li>
 </ul>
 <p>Für Daten beim Entwickler nutze den <a href="#kontakt">Kontakt zum Betatest</a>. Daten bei Apple und OpenAI kannst du auch über <a href="https://privacy.apple.com/">Apples Datenschutzportal</a> und das <a href="https://privacy.openai.com/">Datenschutzportal von OpenAI</a> verwalten oder anfragen.</p>
@@ -105,8 +146,8 @@ aside,.notice{background:var(--tint);padding:1rem 1.15rem;border-radius:.9rem;ma
 
 <section id="rechte">
 <h2>Rechtsgrundlagen und deine Rechte</h2>
-<p>Soweit die DSGVO anwendbar ist, verarbeitet der Entwickler die erforderlichen Einladungs-, Nutzungs- und Diagnosedaten zur Organisation und Stabilität des geschlossenen Tests sowie zur Fehlerbehebung auf Grundlage berechtigter Interessen (Art. 6 Abs. 1 lit. f DSGVO). Dazu gehört auch die sichere Bereitstellung dieser Informationsseite. Angaben zur Einladung sind freiwillig. Für eine Einladung per E-Mail ist eine erreichbare Adresse erforderlich. Für die jeweiligen eigenen Zwecke der Anbieter gelten deren Datenschutzhinweise.</p>
-<p>Soweit eine Verarbeitung auf deiner Einwilligung beruht (Art. 6 Abs. 1 lit. a DSGVO), kannst du sie jederzeit mit Wirkung für die Zukunft widerrufen. Die bisherige Verarbeitung bleibt davon unberührt. Es gibt keine automatisierten Entscheidungen über dich mit rechtlicher oder vergleichbar erheblicher Wirkung.</p>
+<p>Soweit die DSGVO anwendbar ist, verarbeitet der Entwickler die erforderlichen Einladungs-, Nutzungs- und Diagnosedaten zur Organisation und Stabilität des geschlossenen Tests sowie zur Fehlerbehebung auf Grundlage berechtigter Interessen (Art. 6 Abs. 1 lit. f DSGVO). Dazu gehört auch die sichere Bereitstellung dieser Informationsseite. Freiwillige Rückmeldungen bearbeitet der Entwickler in seinem berechtigten Interesse, Support zu leisten und Fehler zu beheben. Angaben zur Einladung sind freiwillig. Für eine Einladung per E-Mail ist eine erreichbare Adresse erforderlich. Für die jeweiligen eigenen Zwecke der Anbieter gelten deren Datenschutzhinweise.</p>
+<p>Soweit der Entwickler für die freiwillig freigegebene Übermittlung an Apple zum Abgleich oder an OpenAI zur Anmeldung und Lernhilfe verantwortlich ist, ist deine Einwilligung die Grundlage (Art. 6 Abs. 1 lit. a DSGVO). Ohne Freigabe entfällt die jeweilige Zusatzfunktion. Das lokale Lernen bleibt möglich. Du kannst deine Einwilligung über die <a href="#loeschen">jeweiligen Einstellungen</a> jederzeit mit Wirkung für die Zukunft widerrufen. Die bisherige Verarbeitung bleibt davon unberührt. Es gibt keine automatisierten Entscheidungen über dich mit rechtlicher oder vergleichbar erheblicher Wirkung.</p>
 <p>Je nach gesetzlichen Voraussetzungen hast du Anspruch auf Auskunft, Berichtigung, Löschung, Einschränkung und Datenübertragbarkeit. Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, insbesondere an deinem Wohn- oder Arbeitsort.</p>
 <p class="notice"><strong>Widerspruchsrecht.</strong> Wenn die Verarbeitung auf berechtigten Interessen beruht, kannst du ihr aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit über den <a href="#kontakt">Kontakt zum Betatest</a> widersprechen.</p>
 </section>
